@@ -1,0 +1,16 @@
+---
+description: 技术栈与项目结构约定
+alwaysApply: true
+---
+
+# 技术栈
+
+- Next.js 16 (App Router) + TypeScript + Tailwind CSS v4
+- 组件放 `components/`，页面放 `app/`
+- 路径别名：`@/*` 指向项目根目录
+
+# 约定
+
+- 优先使用 Server Components；需要浏览器 API（localStorage 等）时用 `"use client"`
+- 不引入新 npm 依赖，除非 README 里说明了原因
+- UI 文案默认中文，代码标识符用英文

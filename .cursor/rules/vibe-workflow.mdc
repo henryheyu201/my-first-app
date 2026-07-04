@@ -1,0 +1,20 @@
+---
+description: Vibe coding 迭代工作流
+alwaysApply: true
+---
+
+# 迭代原则
+
+- 每次只改一个可验证的小功能
+- 改完必须说明如何本地验证（命令 + 预期结果）
+- 先 mock / localStorage，再接真实数据库
+
+# 安全
+
+- 绝不提交 `.env` 或 API 密钥
+- 密钥只通过环境变量配置，用 `.env.example` 文档化
+
+# Git
+
+- commit message 用英文
+- 每个能跑的小版本建议 commit 一次
