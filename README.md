@@ -15,10 +15,27 @@ npm run dev
 
 浏览器打开 [http://localhost:3000](http://localhost:3000)
 
+## 部署（GitHub + Vercel）
+
+首次部署需在终端运行（会打开浏览器登录）：
+
+```bash
+bash ~/Projects/my-first-app/scripts/deploy.sh
+```
+
+或分步：
+
+```bash
+gh auth login          # 登录 GitHub
+gh repo create my-first-app --public --source=. --remote=origin --push
+npx vercel --prod      # 登录 Vercel 并部署
+```
+
 ## 当前里程碑
 
-- [x] 项目初始化
-- [ ] Hello 页面 + 习惯打卡 MVP（localStorage mock）
+- [x] 项目初始化 + Next.js
+- [x] 习惯打卡 MVP（localStorage）
+- [ ] 推 GitHub + Vercel 公开链接（需运行 deploy 脚本）
 
 ## 技术栈
 
